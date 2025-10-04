@@ -103,40 +103,42 @@ export default function Navbar() {
             </div>
 
             {/* MENU MOBILE NAVIGATION */}
-            {isOpen && <div className="md:hidden absolute top-full left-0 right-0 bg-white shadow-lg z-40">
-                <nav className="container mx-auto px-4 py-4">
-                    <ul className="flex flex-col space-y-1">
-                        {navItems.map(item => {
-                            return <li key={item.name}>
-                                <NavLink
-                                    to={item.path}
-                                    onClick={handleClose}
-                                    className={({ isActive }) => `flex items-center px-4 py-3 rounded-lg ${isActive ? `bg-gradient-to-r ${item.color}/10` : "hover:bg-gray-100"} transition-colors`}>
-                                    {({ isActive }) => <>
-                                        <item.icon className={`size-5 ${isActive ? `text-${item.color.split('-')[1]}-500` : "text-gray-600"}`} />
-                                        <span className={`ml-3 ${isActive ? `text-${item.color.split('-')[1]}-600 font-medium` : "text-gray-600"}`}>{item.name}</span>
-                                    </>}
-                                </NavLink>
+            {
+                isOpen && <div className="md:hidden absolute top-full left-0 right-0 bg-white shadow-lg z-40">
+                    <nav className="container mx-auto px-4 py-4">
+                        <ul className="flex flex-col space-y-1">
+                            {navItems.map(item => {
+                                return <li key={item.name}>
+                                    <NavLink
+                                        to={item.path}
+                                        onClick={handleClose}
+                                        className={({ isActive }) => `flex items-center px-4 py-3 rounded-lg ${isActive ? `bg-gradient-to-r ${item.color}/10` : "hover:bg-gray-100"} transition-colors`}>
+                                        {({ isActive }) => <>
+                                            <item.icon className={`size-5 ${isActive ? `text-${item.color.split('-')[1]}-500` : "text-gray-600"}`} />
+                                            <span className={`ml-3 ${isActive ? `text-${item.color.split('-')[1]}-600 font-medium` : "text-gray-600"}`}>{item.name}</span>
+                                        </>}
+                                    </NavLink>
 
-                            </li>
-                        })}
+                                </li>
+                            })}
 
-                        <div className="flex justify-between items-center mt-4">
-                            <Link to="/cart" className="relative group p-2" onClick={handleClose}>
-                                <FaOpencart className="relative size-5 text-gray-600 group-hover:text-amber-600" />
-                                {totalQuantity > 0 && (
-                                    <span className="absolute top-0 right-0 -mt-1 -mr-1 size-5 flex items-center justify-center text-[10px] font-bold text-white bg-gradient-to-r from-amber-500 to-orange-600 rounded-full">
-                                        {totalQuantity}
-                                    </span>
-                                )}
-                            </Link>
-                            <Link to="/login" className="p-2 group" onClick={handleClose}>
-                                <User className="size-5 text-gray-600 group-hover:text-emerald-600 transition-colors duration-300 z-10" />
-                            </Link>
-                        </div>
-                    </ul>
-                </nav>
-            </div>}
+                            <div className="flex justify-between items-center mt-4">
+                                <Link to="/cart" className="relative group p-2" onClick={handleClose}>
+                                    <FaOpencart className="relative size-5 text-gray-600 group-hover:text-amber-600" />
+                                    {totalQuantity > 0 && (
+                                        <span className="absolute top-0 right-0 -mt-1 -mr-1 size-5 flex items-center justify-center text-[10px] font-bold text-white bg-gradient-to-r from-amber-500 to-orange-600 rounded-full">
+                                            {totalQuantity}
+                                        </span>
+                                    )}
+                                </Link>
+                                <Link to="/login" className="p-2 group" onClick={handleClose}>
+                                    <User className="size-5 text-gray-600 group-hover:text-emerald-600 transition-colors duration-300 z-10" />
+                                </Link>
+                            </div>
+                        </ul>
+                    </nav>
+                </div>
+            }
         </header>
     )
 }

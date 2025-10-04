@@ -3,22 +3,22 @@ import { FaFacebook, FaTwitter, FaInstagram, FaYoutube } from "react-icons/fa"
 import type { Book } from "@/types/books";
 import type { Branch } from "@/types/branches";
 
-import BP1 from "./BP1.png";
-import BP2 from "./BP2.png";
-import BP3 from "./BP3.png";
-import BP4 from "./BP4.png";
-import BP5 from "./BP5.png";
-import BP6 from "./BP6.png";
-import BP7 from "./BP7.png";
-import BP8 from "./BP8.png";
-import BP9 from "./BP9.png";
-import BP10 from "./BP10.png";
-import BP11 from "./BP11.png";
-import BP12 from "./BP12.png";
-import BP13 from "./BP13.png";
-import BP14 from "./BP14.png";
-import BP15 from "./BP15.png";
-import BP16 from "./BP16.png";
+import BP1 from "../assets/BP1.png";
+import BP2 from "../assets/BP2.png";
+import BP3 from "../assets/BP3.png";
+import BP4 from "../assets/BP4.png";
+import BP5 from "../assets/BP5.png";
+import BP6 from "../assets/BP6.png";
+import BP7 from "../assets/BP7.png";
+import BP8 from "../assets/BP8.png";
+import BP9 from "../assets/BP9.png";
+import BP10 from "../assets/BP10.png";
+import BP11 from "../assets/BP11.png";
+import BP12 from "../assets/BP12.png";
+import BP13 from "../assets/BP13.png";
+import BP14 from "../assets/BP14.png";
+import BP15 from "../assets/BP15.png";
+import BP16 from "../assets/BP16.png";
 
 import Book1 from "../assets/Book1.png"
 import Book2 from "../assets/Book2.png"
@@ -46,7 +46,6 @@ import A1 from "../assets/A1.png"
 import A2 from "../assets/A2.png"
 import A3 from "../assets/A3.png"
 import type { TeamMember } from "@/types/team";
-import type { Stat } from "@/types/stats";
 
 export const books: Book[] = [
   {
@@ -231,7 +230,7 @@ export const teamMembers: TeamMember[] = [
   }
 ];
 
-export const stats: Stat[] = [
+export const stats = [
   {
     icon: "FaHeart",
     title: "Happy Readers",

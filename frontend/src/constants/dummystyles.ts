@@ -1,4 +1,3 @@
-// assets/dummy/dummystyles.js
 
 // Updated navbarStyles
 export const navbarStyles = {
@@ -22,63 +21,17 @@ export const navbarStyles = {
 
 //banner
 
-export const container =
-    "min-h-screen flex items-center justify-center px-4 pt-20 md:pt-29 pb-12 relative bg-gradient-to-br from-[#43C6AC]/90 to-[#2B5876]/90";
-
-export const glassBox =
-    "backdrop-blur-2xl bg-white/95 rounded-xl md:rounded-[2rem] shadow-lg md:shadow-2xl max-w-7xl w-full mx-4 p-6 md:p-8 lg:p-12 relative overflow-hidden";
-
-export const geometricOverlay = "absolute inset-0 opacity-10 pointer-events-none";
 
 export const wordWrapper = "relative h-8 md:h-10 overflow-hidden";
 
 export const wordClass =
     "absolute text-2xl sm:text-3xl font-medium text-transparent bg-clip-text bg-gradient-to-r from-[#2B5876] to-[#43C6AC] transition-all duration-500";
 
-export const headerText =
-    "text-4xl sm:text-5xl md:text-6xl font-bold leading-tight";
-
 export const subHeader =
     "font-light text-3xl sm:text-4xl md:text-5xl text-gray-800";
 
 export const paragraphText =
     "text-gray-700 text-base md:text-lg lg:text-xl leading-relaxed max-w-2xl";
-
-export const formContainer = "flex gap-4 flex-col sm:flex-row";
-
-export const inputWrapper = "flex-1 relative group";
-
-export const inputField =
-    "w-full pl-12 md:pl-14 pr-4 md:pr-6 py-3 md:py-4 bg-transparent border-0 focus:ring-0 text-gray-800 placeholder-gray-400 text-base md:text-lg font-medium";
-
-export const searchButton =
-    "px-6 md:px-8 py-3 md:py-4 bg-gradient-to-r from-[#2B5876] to-[#43C6AC] text-white rounded-lg md:rounded-xl font-medium hover:shadow-lg transition-all duration-300 shadow-md flex items-center gap-2 justify-center hover:-translate-y-0.5 text-sm md:text-base";
-
-export const statsContainer = "flex flex-wrap gap-4 md:gap-6 pt-4 md:pt-6";
-
-export const statBox = "pr-4 md:pr-6 border-r last:border-0 border-gray-200";
-
-export const statNumber = "text-xl md:text-2xl font-bold text-[#2B5876]";
-
-export const statLabel = "text-gray-600 text-xs md:text-sm";
-
-export const imageSection = "relative group flex justify-center mt-8 lg:mt-0";
-
-export const imageWrapper =
-    "relative w-full max-w-md lg:max-w-lg aspect-square bg-gradient-to-br from-white/20 to-[#F8FFAE]/10 rounded-xl md:rounded-2xl overflow-hidden";
-
-export const imageStyle =
-    "w-full h-full object-contain object-center transform group-hover:scale-[1.02] transition-transform duration-500";
-
-export const overlayEffect =
-    "absolute inset-0 mix-blend-overlay bg-gradient-to-t from-[#2B5876]/10 to-transparent";
-
-export const scrollTextSection = "mt-8 md:mt-12 border-t border-gray-100 pt-4 md:pt-6";
-
-export const scrollText =
-    "text-center text-xs md:text-sm text-gray-400 font-medium tracking-wide";
-
-
 
 
 // assets/dummy/dummystyles.js
